@@ -16,7 +16,7 @@ Access the app online at:
 
 Before using the app, you must personalize it by entering your **name**.
 
-#### 👉 Steps:
+#### 👉 Steps
 1. Open the app and go to the **⚙️ Settings** section.
 2. Enter your name in the input field.
 
