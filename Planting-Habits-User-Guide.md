@@ -12,16 +12,21 @@ Access the app online at:
 
 ## 📱 Getting Started
 
-### 1. **Set Up Your Profile**
-Before you can begin using the app, you'll need to personalize it by entering your name.
+### 🔧 Set Up Your Profile
 
-To do this:
-- Open the app and navigate to the Settings section.
-- Enter your name in the provided input field.
+Before using the app, you must personalize it by entering your **name**.
 
-🚨 **Important**
+#### 👉 Steps:
+1. Open the app and go to the **⚙️ Settings** section.
+2. Enter your name in the input field.
 
-Your name is required to enable full functionality of the app. Until it is provided, features such as adding, tracking, or editing habits will remain **disabled**. This ensures your habit data is properly stored and linked to your profile.
+### 🚨 Important
+
+Providing your name is **required** to unlock the full functionality of the app.  
+Until it's set:
+
+- 🚫 You **cannot add**, **track**, or **edit** habits.
+- ✅ This ensures your data is saved and linked properly to your profile.
 
 ---
 
